@@ -1,4 +1,4 @@
-# Ideas
-## Bill split and share app on mobile
-## Address book search for contains app on mobile
-## Shopping comparison site (ebay and amazon)
+### Ideas
+1. Bill split and share app on mobile
+2. Address book search for contains app on mobile
+3. Shopping comparison site (ebay and amazon)
