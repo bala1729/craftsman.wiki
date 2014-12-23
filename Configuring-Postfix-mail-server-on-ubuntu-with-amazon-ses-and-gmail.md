@@ -1,10 +1,10 @@
 For ubuntu
 
 1. Install Postfix if not already there
-sudo apt-get install postfix
+    sudo apt-get install postfix
 
 2. Install mailutils
-sudo apt-get install mailutils
+   sudo apt-get install mailutils
 
    During installation there will be a prompt for configuration please skip the step
 
